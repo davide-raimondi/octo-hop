@@ -2,6 +2,11 @@
 
 *Underwater endless arcade game with dynamic biomes, near-miss bonuses and a skin shop, in a single HTML file.*
 
+
+<p align="center">
+  <img src="https://image.thum.io/get/width/540/https://davide-raimondi.github.io/octo-hop/" alt="Schermata di octo-hop" width="320" />
+</p>
+
 > Arcade subacqueo a scorrimento con biomi dinamici, sistema di ricompense near-miss e negozio di skin, sviluppato in un singolo file HTML.
 
 [![Gioca Ora](https://img.shields.io/badge/GIOCA%20ORA-Live%20su%20GitHub%20Pages-success?style=for-the-badge&logo=github)](https://davide-raimondi.github.io/octo-hop/)
